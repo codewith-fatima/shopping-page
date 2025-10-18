@@ -1,0 +1,109 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:plum
+
+}
+header{
+    background-color: plum; 
+padding: 15px 30px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+color: azure;
+}
+header img{
+    height: 45px;
+    border-radius: 50%;
+    width: 50px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+.hero{
+    text-align: center;
+    padding: 90px 20px;
+    background: url(../images/imagesbanner.png) no-repeat center/cover;
+    color: darkgreen
+}
+.hero h2{
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+.hero p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.hero button{
+    padding: 10px 25px;
+    border: none;
+    background-color: blueviolet;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.hero button:hover {
+    background: #e65c00;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+.products{
+    display:flex ;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 50px 20px;
+    flex-wrap: nowrap;
+    align-items: center;
+justify-content: center;
+}
+.item {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 1);
+    text-align: center;
+    width: 220px;
+    border: 1px solid #ddd;
+margin: 0;
+}
+.item img {
+    width: 100%;
+    border-radius: 5px;
+
+}
+.item h3{
+    margin: 15px 0 10px;
+}
+.item p{
+    font-size: 14px;
+    margin-bottom: 10px;
+
+}
+.item button{
+    background-color: lightsalmon;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.item button:hover{
+    background-color: #e65c00;
+}
+footer{
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
